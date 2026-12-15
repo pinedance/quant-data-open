@@ -2,10 +2,6 @@
 # poetry.lock
 
 # DEV
-.claude/
-.agent/
-.agents/
-.gemini/
 .ruff_cache/
 .dev/
 _*/
