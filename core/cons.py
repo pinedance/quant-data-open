@@ -34,10 +34,10 @@ config_gsheet_tickers_req_yh = _constants.get("config_gsheet_tickers_req_yh", {
 })
 
 data_url = _constants.get("data_url", dict(
-    kr_ticker_list = "https://pinedance.github.io/quant-data-open/dist/CompanyList.html",
-    yh_last = "http://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/raw.html",
-    krx_last = "http://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/raw.html",
-    misc = "https://pinedance.github.io/quant-data-open/dist/misc.html"
+    kr_ticker_list = "https://pinedance.github.io/data-quant-open/dist/CompanyList.html",
+    yh_last = "https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/raw.html",
+    krx_last = "https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/raw.html",
+    misc = "https://pinedance.github.io/data-quant-open/dist/misc.html"
 ))
 
 # From Yahoo Finance (Alternative)

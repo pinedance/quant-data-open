@@ -135,7 +135,7 @@ def notice_price_status_batch(status_results, tickers=None):
 
 
 def send_telegram_dashboard_summary(data):
-    BASE = "https://pinedance.github.io/quant-data-open/dist"
+    BASE = "https://pinedance.github.io/data-quant-open/dist"
     regime = data["market_regime"]
     sign = "+" if regime["tip_momentum"] > 0 else ""
     market_regime_lines = [

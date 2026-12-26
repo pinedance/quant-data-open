@@ -25,8 +25,8 @@
 
 ```bash
 # 저장소 복제 및 의존성 패키지 설치
-git clone https://github.com/pinedance/quant-data-open.git
-cd quant-data-open
+git clone https://github.com/pinedance/data-quant-open.git
+cd data-quant-open
 uv sync
 
 # 중요: 데이터 전용 'output' 브랜치를 ./output 폴더에 연결 (최초 1회 실행)
@@ -138,67 +138,67 @@ uv run scripts/build_misc.py
 
 ### 마켓 대시보드 (Quant Dashboard)
 
-- **해외 (US) 마켓 대시보드**: [Dashboard](https://pinedance.github.io/quant-data-open/dist/US/dashboard.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/US/dashboard.json)
-- **국내 (KR) 마켓 대시보드**: [Dashboard](https://pinedance.github.io/quant-data-open/dist/KR/dashboard.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/KR/dashboard.json)
-- **US Market Regime (TIP 13612M 모멘텀)**: [Chart & Table](https://pinedance.github.io/quant-data-open/dist/US/market-regime.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/US/market-regime.json)
+- **해외 (US) 마켓 대시보드**: [Dashboard](https://pinedance.github.io/data-quant-open/dist/US/dashboard.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/US/dashboard.json)
+- **국내 (KR) 마켓 대시보드**: [Dashboard](https://pinedance.github.io/data-quant-open/dist/KR/dashboard.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/KR/dashboard.json)
+- **US Market Regime (TIP 13612M 모멘텀)**: [Chart & Table](https://pinedance.github.io/data-quant-open/dist/US/market-regime.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/US/market-regime.json)
 
 ### 상장 주식
 
 **국내 상장 주식 목록** (현재 기준)
 
-- 전체: [Table](https://pinedance.github.io/quant-data-open/dist/CompanyList.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/CompanyList.json)
+- 전체: [Table](https://pinedance.github.io/data-quant-open/dist/CompanyList.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/CompanyList.json)
 
 ### ETF 가격 데이터
 
 **국내 ETF 가격** (종가, 약 5년)
 
-- 일간 (KRX): [전체](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/raw.html) | [최근 300일](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/raw-300.html)
-- 일간 (Naver, 최근 60일): [Table](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/raw-nv.html)
-- 일간 EMA3: [전체](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/ema3.html) | [최근 300일](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/ema3-300.html)
-- 월간 (현재): [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/M/raw-current.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/M/ema3-current.html)
-- 월간 (월말): [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/M/raw-eom.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/price/M/ema3-eom.html)
+- 일간 (KRX): [전체](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/raw.html) | [최근 300일](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/raw-300.html)
+- 일간 (Naver, 최근 60일): [Table](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/raw-nv.html)
+- 일간 EMA3: [전체](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/ema3.html) | [최근 300일](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/ema3-300.html)
+- 월간 (현재): [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/M/raw-current.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/M/ema3-current.html)
+- 월간 (월말): [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/M/raw-eom.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/M/ema3-eom.html)
 
 **국내 ETF MACD 시그널** (월간)
 
-- Raw Histogram: [현재](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/raw-current-histogram.html) | [월말](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/raw-eom-histogram.html)
-- Raw Line: [현재](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/raw-current-line.html) | [월말](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/raw-eom-line.html)
-- EMA3 Histogram: [현재](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/ema3-current-histogram.html) | [월말](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/ema3-eom-histogram.html)
-- EMA3 Line: [현재](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/ema3-current-line.html) | [월말](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/MACD/M/ema3-eom-line.html)
+- Raw Histogram: [현재](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/raw-current-histogram.html) | [월말](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/raw-eom-histogram.html)
+- Raw Line: [현재](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/raw-current-line.html) | [월말](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/raw-eom-line.html)
+- EMA3 Histogram: [현재](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/ema3-current-histogram.html) | [월말](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/ema3-eom-histogram.html)
+- EMA3 Line: [현재](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/ema3-current-line.html) | [월말](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/MACD/M/ema3-eom-line.html)
 
 **국내 ETF 모멘텀 시그널** (일간, 1M·3M·6M·12M·13612M)
 
-- 1M: [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/1M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/1M/D/ema3.html)
-- 3M: [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/3M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/3M/D/ema3.html)
-- 6M: [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/6M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/6M/D/ema3.html)
-- 12M: [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/12M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/12M/D/ema3.html)
-- 13612M (평균): [Raw](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/13612M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/KR/stocks/signals/momentum/13612M/D/ema3.html)
+- 1M: [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/1M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/1M/D/ema3.html)
+- 3M: [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/3M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/3M/D/ema3.html)
+- 6M: [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/6M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/6M/D/ema3.html)
+- 12M: [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/12M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/12M/D/ema3.html)
+- 13612M (평균): [Raw](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/13612M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/KR/stocks/signals/momentum/13612M/D/ema3.html)
 
 **해외 ETF 가격** (종가, 약 5년)
 
-- 일간 (Yahoo Finance): [전체](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/raw.html) | [최근 300일](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/raw-300.html)
-- 일간 EMA3: [전체](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/ema3.html) | [최근 300일](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/ema3-300.html)
-- 월간 (현재): [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/M/raw-current.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/M/ema3-current.html)
-- 월간 (월말): [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/M/raw-eom.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/price/M/ema3-eom.html)
+- 일간 (Yahoo Finance): [전체](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/raw.html) | [최근 300일](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/raw-300.html)
+- 일간 EMA3: [전체](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/ema3.html) | [최근 300일](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/ema3-300.html)
+- 월간 (현재): [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/M/raw-current.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/M/ema3-current.html)
+- 월간 (월말): [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/M/raw-eom.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/price/M/ema3-eom.html)
 
 **해외 ETF MACD 시그널** (월간)
 
-- Raw Histogram: [현재](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/raw-current-histogram.html) | [월말](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/raw-eom-histogram.html)
-- Raw Line: [현재](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/raw-current-line.html) | [월말](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/raw-eom-line.html)
-- EMA3 Histogram: [현재](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/ema3-current-histogram.html) | [월말](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/ema3-eom-histogram.html)
-- EMA3 Line: [현재](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/ema3-current-line.html) | [월말](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/MACD/M/ema3-eom-line.html)
+- Raw Histogram: [현재](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/raw-current-histogram.html) | [월말](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/raw-eom-histogram.html)
+- Raw Line: [현재](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/raw-current-line.html) | [월말](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/raw-eom-line.html)
+- EMA3 Histogram: [현재](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/ema3-current-histogram.html) | [월말](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/ema3-eom-histogram.html)
+- EMA3 Line: [현재](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/ema3-current-line.html) | [월말](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/MACD/M/ema3-eom-line.html)
 
 **해외 ETF 모멘텀 & Market Regime 시그널** (일간, 1M·3M·6M·12M·13612M)
 
-- 1M: [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/1M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/1M/D/ema3.html)
-- 3M: [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/3M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/3M/D/ema3.html)
-- 6M: [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/6M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/6M/D/ema3.html)
-- 12M: [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/12M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/12M/D/ema3.html)
-- 13612M (평균): [Raw](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/13612M/D/raw.html) | [EMA3](https://pinedance.github.io/quant-data-open/dist/US/stocks/signals/momentum/13612M/D/ema3.html)
-- TIP Market Regime: [Chart & Table](https://pinedance.github.io/quant-data-open/dist/US/market-regime.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/US/market-regime.json)
+- 1M: [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/1M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/1M/D/ema3.html)
+- 3M: [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/3M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/3M/D/ema3.html)
+- 6M: [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/6M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/6M/D/ema3.html)
+- 12M: [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/12M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/12M/D/ema3.html)
+- 13612M (평균): [Raw](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/13612M/D/raw.html) | [EMA3](https://pinedance.github.io/data-quant-open/dist/US/stocks/signals/momentum/13612M/D/ema3.html)
+- TIP Market Regime: [Chart & Table](https://pinedance.github.io/data-quant-open/dist/US/market-regime.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/US/market-regime.json)
 
 ### 경기 지표
 
-**[월간 경기 지표](https://pinedance.github.io/quant-data-open/dist/KR/economy/M/ECOS.html)**
+**[월간 경기 지표](https://pinedance.github.io/data-quant-open/dist/KR/economy/M/ECOS.html)**
 
 - 국고채 잔액, 환율(달러), 통화량(M2)
 - KOSPI/KOSDAQ 종가 및 거래대금
@@ -210,24 +210,24 @@ uv run scripts/build_misc.py
 - 실업률, 고용률
 - 소비자물가지수, 생산자물가지수
 
-**[일간 경기 지표 (ECOS)](https://pinedance.github.io/quant-data-open/dist/KR/economy/D/ECOS.html)** (약 1.5년)
+**[일간 경기 지표 (ECOS)](https://pinedance.github.io/data-quant-open/dist/KR/economy/D/ECOS.html)** (약 1.5년)
 
 - 시장금리: MMF 7일, 국고채(1년/3년/5년/10년/20년/30년)
 
-**[일간 시장 지표](https://pinedance.github.io/quant-data-open/dist/KR/economy/D/markets.html)** (약 1년)
+**[일간 시장 지표](https://pinedance.github.io/data-quant-open/dist/KR/economy/D/markets.html)** (약 1년)
 
 - 환율(달러-원), 금리(한국/미국 국채 10년)
 - 골드(원), 원유(WTI)
 - 주식(S&P500, NASDAQ100, KOSPI, KOSDAQ)
 
-**[일간 미국 경제 지표](https://pinedance.github.io/quant-data-open/dist/US/economy/D/data.html)**
+**[일간 미국 경제 지표](https://pinedance.github.io/data-quant-open/dist/US/economy/D/data.html)**
 
 - 달러 인덱스(DX-Y), 달러원 환율(KRW=X)
 
 ### 기타 데이터
 
-- [일평균 수출액 (월간)](https://pinedance.github.io/quant-data-open/dist/KR/economy/M/average-daily-exports.html)
-- 기타: [Table](https://pinedance.github.io/quant-data-open/dist/misc.html) | [JSON](https://pinedance.github.io/quant-data-open/dist/misc.json)
+- [일평균 수출액 (월간)](https://pinedance.github.io/data-quant-open/dist/KR/economy/M/average-daily-exports.html)
+- 기타: [Table](https://pinedance.github.io/data-quant-open/dist/misc.html) | [JSON](https://pinedance.github.io/data-quant-open/dist/misc.json)
 
 ---
 
@@ -257,7 +257,7 @@ uv run scripts/build_misc.py
 ### 프로젝트 구조
 
 ```
-quant-data-open/
+data-quant-open/
 ├── core/              # Python 유틸리티 모듈
 ├── scripts/           # 데이터 수집 스크립트
 ├── templates/         # Jinja2 템플릿
@@ -319,7 +319,7 @@ uv run build.py
 
 - 국내 ETF (Google Sheets): [KR_ETF_TICKERS_FOR_DATA](https://docs.google.com/spreadsheets/d/1UqlIF8aXCsRhGYPHttIgtgVDNbyUJOtOmEsM4u3q5H0/) (`TICKERS_REQ` 시트)
 - 해외 ETF (Google Sheets): [US_ETF_TICKERS_FOR_DATA](https://docs.google.com/spreadsheets/d/12zl9KtKP2QaQYvykZ7ABk30jrjuqP4KrcRiWbzn7eII/) (`TICKERS_REQ` 시트)
-- Ticker 수정 후 [GitHub Actions](https://github.com/pinedance/quant-data-open/actions)에서 수동 실행 가능
+- Ticker 수정 후 [GitHub Actions](https://github.com/pinedance/data-quant-open/actions)에서 수동 실행 가능
 
 ### 환경 변수
 

@@ -3,7 +3,7 @@ name: Update data daily
 on:
   workflow_dispatch:
 
-  # service-cron-jobs 로 대체
+  # svc-ops-cron-jobs 로 대체
   # schedule:
     # Seoul 19:07 월-금 -> UTC 10:07
     # - cron: "07 10 * * *"

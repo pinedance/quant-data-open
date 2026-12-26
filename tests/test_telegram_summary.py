@@ -24,9 +24,9 @@ def test_telegram_dashboard_summary(mock_send):
     assert mock_send.called
     sent_msg = mock_send.call_args[0][0]
     assert "<b>📊 [Quant Data] Dashboard Summary</b>" in sent_msg
-    assert ' 🇺🇸 2026-09-23 | <a href="https://pinedance.github.io/quant-data-open/dist/US/dashboard.html">Dashboard</a>' in sent_msg
-    assert ' 🇰🇷 2026-09-23 | <a href="https://pinedance.github.io/quant-data-open/dist/KR/dashboard.html">Dashboard</a>' in sent_msg
-    assert '🌤️ <b>Market Regime</b>\n •<a href="https://pinedance.github.io/quant-data-open/dist/US/market-regime.html">TIP Mom</a>: +1.2%' in sent_msg
+    assert ' 🇺🇸 2026-09-23 | <a href="https://pinedance.github.io/data-quant-open/dist/US/dashboard.html">Dashboard</a>' in sent_msg
+    assert ' 🇰🇷 2026-09-23 | <a href="https://pinedance.github.io/data-quant-open/dist/KR/dashboard.html">Dashboard</a>' in sent_msg
+    assert '🌤️ <b>Market Regime</b>\n •<a href="https://pinedance.github.io/data-quant-open/dist/US/market-regime.html">TIP Mom</a>: +1.2%' in sent_msg
     assert '<a href="https://stock.naver.com/domestic/stock/0113D0">0113D0</a>' in sent_msg
     assert '<a href="https://finance.yahoo.com/quote/SPY">SPY</a>' in sent_msg
     assert '<a href="https://stock.naver.com/domestic/stock/0113D0">0113D0</a>(2.8)' in sent_msg
@@ -43,8 +43,8 @@ def test_telegram_dashboard_summary_fallback_base_dates(mock_send):
     send_telegram_dashboard_summary(mock_data)
     assert mock_send.called
     sent_msg = mock_send.call_args[0][0]
-    assert ' 🇺🇸 N/A | <a href="https://pinedance.github.io/quant-data-open/dist/US/dashboard.html">Dashboard</a>' in sent_msg
-    assert ' 🇰🇷 N/A | <a href="https://pinedance.github.io/quant-data-open/dist/KR/dashboard.html">Dashboard</a>' in sent_msg
+    assert ' 🇺🇸 N/A | <a href="https://pinedance.github.io/data-quant-open/dist/US/dashboard.html">Dashboard</a>' in sent_msg
+    assert ' 🇰🇷 N/A | <a href="https://pinedance.github.io/data-quant-open/dist/KR/dashboard.html">Dashboard</a>' in sent_msg
 
 
 @patch('core.message.send_telegram_message')

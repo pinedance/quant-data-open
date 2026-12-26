@@ -101,10 +101,10 @@ constants:
     sheet_name: "AaverageDailyExportsKR"
 
   data_url:
-    kr_ticker_list: "https://pinedance.github.io/quant-data-open/dist/CompanyList.html"
-    yh_last: "http://pinedance.github.io/quant-data-open/dist/US/stocks/price/D/raw.html"
-    krx_last: "http://pinedance.github.io/quant-data-open/dist/KR/stocks/price/D/raw.html"
-    misc: "https://pinedance.github.io/quant-data-open/dist/misc.html"
+    kr_ticker_list: "https://pinedance.github.io/data-quant-open/dist/CompanyList.html"
+    yh_last: "https://pinedance.github.io/data-quant-open/dist/US/stocks/price/D/raw.html"
+    krx_last: "https://pinedance.github.io/data-quant-open/dist/KR/stocks/price/D/raw.html"
+    misc: "https://pinedance.github.io/data-quant-open/dist/misc.html"
 
   # Naver Indices Crawler Configuration
   naver_economy_queue:

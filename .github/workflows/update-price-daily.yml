@@ -3,7 +3,7 @@ name: Update price daily
 on:
   workflow_dispatch:
 
-  # service-cron-jobs 로 대체
+  # svc-ops-cron-jobs 로 대체
   # schedule:
     # Seoul KST 07:17 -> UTC 22:17
     # - cron: "17 22 * * *"
